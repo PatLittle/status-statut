@@ -1,7 +1,7 @@
 url: https://open.canada.ca/data/en/api/3/action/datastore_search?resource_id=grants
 status: up
 code: 200
-responseTime: 665
-lastUpdated: 2026-12-28T02:44:03.546Z
+responseTime: 1029
+lastUpdated: 2026-12-29T04:35:52.128Z
 startTime: 2026-10-31T02:47:09.079Z
 generator: Upptime <https://github.com/upptime/upptime>
